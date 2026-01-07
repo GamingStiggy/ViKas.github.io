@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device=width, initial-scale=1.0">
+    <title>homepage</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+    <title> ViKa's </title>
+</head>
+<body>
+
+    <div class="image-container">
+        <img class="banner" src="images/banner.jpg" alt="banner">
+    </div>
+
+    <div class="navbar">
+        <a href="ViKas.html" class="navbar">Home</a>
+        <a href="About.html" class="navbar">About Us</a>
+        <a href="Contact.html" class="navbar">Contact Us</a>
+        <a href="Product.html" class="navbar">Products</a>
+        <a href="Cart.html" class="navbar">Cart</a>
+    </div>
+
+    <div class="cart">
+<h1>Shopping Cart</h1>
+
+<div class="item">
+<img src="Images/Bread.jfif" alt="Bread"style="width:25%">
+<span>Bread</span>
+<span>£2.50</span>
+<button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+<img src="Images/fruit cakes.jfif" alt="fruit cake"style="width:25%">
+<span>fruit cake</span>
+<span>£5.00</span>
+<button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+<img src="Images/Ice fingers.jfif" alt="ice fingers"style="width:25%">
+<span>ice fingers</span>
+<span>£2.00</span>
+<button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+<img src="Images/Bread rolls.jfif" alt="Bread rolls"style="width:25%">
+<span>Bread rolls</span>
+<span>£5.00</span>
+<button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+</div>
+
+<audio id="cartSound" src="audio/register-cha-ching-376896.mp3" preload="auto"></audio>
+<script>
+let total = 0;
+function addToCart(price) {
+total += price;
+document.getElementById('total').innerText = total.toFixed(2);
+}
+</script>
+<script>
+document.getElementById('addToCartBtn').addEventListener('click', function() {
+var sound = document.getElementById('cartSound');
+sound.play();
+});
+</script>
+
+
+<script>
+let total = 0;
+function addToCart(price) {
+total += price;
+document.getElementById('total').innerText = total.toFixed(2);
+}
+</script>
+<script>
+document.getElementById('addToCartBtn').addEventListener('click', function() {
+var sound = document.getElementById('cartSound');
+sound.play();
+});
+</script>
+
+    </body>
+</html>

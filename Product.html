@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device=width, initial-scale=1.0">
+    <title>homepage</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+    <title> ViKa's </title>
+</head>
+<body>
+
+    <div class="image-container">
+        <img class="banner" src="images/banner.jpg" alt="banner">
+    </div>
+
+    <div class="navbar">
+        <a href="ViKas.html" class="navbar">Home</a>
+        <a href="About.html" class="navbar">About Us</a>
+        <a href="Contact.html" class="navbar">Contact Us</a>
+        <a href="Product.html" class="navbar">Products</a>
+        <a href="Cart.html" class="navbar">Cart</a>
+    </div>
+
+    <!-- Slideshow container -->
+    <div class="Slideshow-container">
+        <div class="mySlides fade">
+            <div class="numbertext">1 / 3</div>
+            <img src="Images/Media (1).jfif" style="width:80%">
+            <div class="text"></div>
+            </div>
+            <img src="Images/Media (2).jfif" style="width:80%">
+            <div class="text"></div>
+            </div>
+            <img src="Images/Media (3).jfif" style="width:80%">
+            <div class="text"></div>
+            </div>
+            <img src="Images/Media (4).jfif" style="width:80%">
+            <div class="text"></div>
+            </div>
+            <img src="Images/Media.jfif" style="width:80%">
+            <div class="text"></div>
+            </div>
+
+<!-- Next and previous buttons -->
+   <a class="prev" onclick="plusSlides(-1)">back</a>
+   <a class="next" onclick="plusSlides(1)">forward</a>
+  </div>
+  <br>
+
+    </div>
+    <script>let slideIndex = 1;
+        showSlides(slideIndex);
+        // Next/previous controls
+        function plusSlides(n) {
+        showSlides(slideIndex += n);
+        }
+        // Thumbnail image controls
+        function currentSlide(n) {
+        showSlides(slideIndex = n);
+        }
+        function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("dot");
+        if (n > slides.length) {slideIndex = 1}
+        if (n < 1) {slideIndex = slides.length}
+        for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex-1].style.display = "inline-block";
+        dots[slideIndex-1].className += " active";
+        }</script>
+        
+    </body>
+</html>
